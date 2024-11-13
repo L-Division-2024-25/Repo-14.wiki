@@ -85,45 +85,10 @@ A: Calibration involves following the manufacturer's instructions to ensure the 
 
 ### **PROBLEM DEFENITION**
 
-* > ## Objective:
-* Develop a design for making a monitor gimbal that supports the computer monitors reliably and offers stable, adjustable support, in order to further enhance the user experience in all sorts of environments.
+A monitor gimbal is a device used to stabilize a computer monitor, often found in gaming setups or professional workstations to reduce vibrations and movements. The objective of developing a monitor gimbal design is to support computer monitors reliably while offering stable and adjustable support, enhancing the user experience in various environments.
 
-* > ## Constraints:
+The design must adhere to several constraints: the gimbal should carry up to 10 kg, facilitate 180-degree rotation and tilt adjustment, and maintain stability during frequent adjustments. It should be user-friendly, with intuitive controls, cost-effective by using quality yet affordable materials, and have a compact, sleek design suitable for both office and domestic use. Durability is also crucial, ensuring the gimbal withstands regular use without significant wear and tear.
 
-*. Weight Limit: The maximum weight the gimbal will carry should be up to 10 kg.
-
-*. Adjustment Facility: The gimbal should have a facility for rotating 360 degrees and for adjustment of tilt.
-
-*. Stability: The design should be stable enough to handle frequent adjustments and movements.
-
-*. Ease of Use: The design should be user-friendly with intuitive adjustment controls.
-
-*. Cost-Effective: The design should not be too expensive, making use of materials and components that ensure quality and affordability.
-
-*. Compact Design: The gimbal should have a compact and sleek design, fit for offices and domestic use.
-
-*. Durability: It must be durable and withstand regular use without signs of wear and tear.
-
-* > ## Functions:
-
-*. Stabilization: The primary function of a monitor gimbal is to stabilize the monitor, ensuring smooth and steady footage even when the camera or 
-   monitor is in motion.
-
-*. Pitch, Roll, and Yaw Control: Gimbals typically have motors that control movement along three axes—pitch (tilt), roll (side-to-side), and yaw 
-   (rotation)—allowing for precise adjustments.
-
-*. Sensor Integration: Gimbals use a combination of sensors, such as accelerometers, gyroscopes, and magnetometers, to detect changes in the monitor's 
-   angle and orientation.
-
-*. Real-Time Adjustments: Control algorithms process data from the sensors and make real-time adjustments to the motors to maintain the monitor's 
-   position and orientation.
-
-*. Creative Movements: Beyond stabilization, gimbals allow for creative movements like tracking shots, panoramas, and time-lapse sequences.
-
-*. Enhanced Flexibility: Gimbals provide flexibility in mounting and positioning the monitor, making it easier to achieve various angles and 
-   perspectives.
-
-*. Professional Quality: By reducing camera shake and vibration, gimbals help produce professional-quality footage.
 
 
 
