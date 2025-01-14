@@ -1,12 +1,10 @@
+# **NEED STATEMENT : MONITOR GIMBAL**
+
 # **PROBLEM DEFENITION**
 
 A monitor gimbal is a device used to stabilize a computer monitor, often found in gaming setups or professional workstations to reduce vibrations and movements. The objective of developing a monitor gimbal design is to support computer monitors reliably while offering stable and adjustable support, enhancing the user experience in various environments.
 
 The design must adhere to several constraints: the gimbal should carry up to 10 kg, facilitate 180-degree rotation and tilt adjustment, and maintain stability during frequent adjustments. It should be user-friendly, with intuitive controls, cost-effective by using quality yet affordable materials, and have a compact, sleek design suitable for both office and domestic use. Durability is also crucial, ensuring the gimbal withstands regular use without significant wear and tear.
-
- * > # # **PROBLEM DEFINATION- MONITOR GIMBLE**
-
-# **NEED STATEMENT : MONITOR GIMBAL**
 
 ## **Questions and Answers**
 
