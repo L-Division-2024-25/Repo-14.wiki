@@ -29,7 +29,7 @@ The design must adhere to several constraints: the gimbal should carry up to 10 
 
 ## **BASIC SURVEY AND REQUIREMENTS**
 
-### # **Basic Survey**
+###  **Basic Survey**
 
  > Purpose: Determine the primary use of the gimbal (e.g., video production, photography, drone technology).
 
@@ -37,7 +37,7 @@ The design must adhere to several constraints: the gimbal should carry up to 10 
 
  >  Market Analysis: Research existing gimbal products, their features, and user reviews to understand market needs and gaps.
 
-### # **Requirements**
+###  **Requirements**
 
  > Stabilization: Ensure the gimbal provides smooth and stable footage by minimizing vibrations and movements.
 
@@ -65,7 +65,7 @@ The design must adhere to several constraints: the gimbal should carry up to 10 
 ![Screenshot 2025-01-25 204417](https://github.com/user-attachments/assets/ee6535fa-944a-49e0-9760-ecaa6b12170f)
 
 
- ### A monitor gimbal is a device that can be used to stabilize a computer monitor. It is often used in gaming setups or professional workstations to reduce any vibrations and movements.
+ A monitor gimbal is a device that can be used to stabilize a computer monitor. It is often used in gaming setups or professional workstations to reduce any vibrations and movements.
 
 
 
